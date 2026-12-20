@@ -1,0 +1,27 @@
+{
+  "keyboard_name": "1-Key Clicker",
+  "manufacturer": "Delingren",
+  "maintainer": "delingren",
+  "processor": "RP2040",
+  "bootloader": "rp2040",
+  "matrix_pins": {
+    "direct": [
+      ["GP27"]
+    ]
+  },
+  "usb": {
+    "vid": "0x4445",
+    "pid": "0x0001",
+    "device_version": "0.0.1"
+  },
+  "features": {
+    "bootmagic": true
+  },
+  "layouts": {
+    "LAYOUT": {
+      "layout": [
+        {"matrix": [0, 0], "x": 0, "y": 0}
+      ]
+    }
+  }
+}
