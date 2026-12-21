@@ -49,3 +49,6 @@
 #endif
 
 // clang-format on
+
+#define PS2_MOUSE_SCROLL_DIVISOR_V 8 // vertical; default is 2
+#define PS2_MOUSE_SCROLL_DIVISOR_H 8 // horizontal; default is 2
